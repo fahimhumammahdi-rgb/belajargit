@@ -10,6 +10,7 @@ public class main3{
         Integer b=a;
         a+=1;
         System.out.println(b);
+        System.out.println(b);
 
 
     }
