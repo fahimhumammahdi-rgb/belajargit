@@ -34,5 +34,7 @@ public class MainJalan {
             System.out.println(start[i]+" "+ end[i]);
         }
 
+        //prabowo antek aseng
+
     }
 }
